@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body style="background-color: cornflowerblue">
+    <h1 style="text-align: center">My Profile</h1>
+    <h2>Name: Elvis Okiru</h2>
+    <h2 style="font-size: 100%">Email: elviseokiru@gmail.com</h2>
+    <h2 style="font-size: 100%">Contact: +254720159253</h2>
+    <img src="eoe.webp" alt="elvis okiru pic" />
+    <h3>About Me:</h3>
+    <p>
+      The image depicts a person deeply engrossed in coding, sitting at a desk
+      and actively working on a computer, and their gaze is focused on the
+      computer screen, which displays lines of code. This image perfectly
+      relates to our previous discussion about HTML code. He is likely writing,
+      reviewing, or debugging code, which could very well include HTML, CSS,
+      JavaScript, or any other programming language used to build websites and
+      web applications. The specific HTML code we discussed earlier is a
+      fundamental building block for web pages. That said, the scene in the
+      image represents the practical application and creation of such code.
+      <br />
+      <br />Finally, this programmer might be using a simple text editor to
+      write HTML like the example we analyzed, which structures the content of a
+      webpage.
+    </p>
+    <br />
+    <h2>Top Skills within My Forte:</h2>
+    <ol>
+      <li>Web Dev</li>
+      <li>Data Analysis</li>
+      <li>System Admin</li>
+      <li>IT Support</li>
+      <li>Project Management</li>
+      <li>Design</li>
+      <li>Writing</li>
+    </ol>
+
+    <h2>Project Ideas(to do list:)</h2>
+    <ul>
+      <li>Skill Management System (SMS)</li>
+      <li>Smart Student Management System</li>
+      <li>AI-Powered Resume Screening System</li>
+      <li>Cybersecurity Threat Detection Dashboard</li>
+      <li>E-Commerce Platform</li>
+      <li>Smart Attendance System Using Face Recognition</li>
+      <li>Personal Finance and Budget Tracking App</li>
+    </ul>
+
+    <h3>Companies</h3>
+    <table style="width: 50%" border="">
+      <tr>
+        <th>Company</th>
+        <th>Contact</th>
+        <th>Country</th>
+      </tr>
+      <tr>
+        <td>Microsoft</td>
+        <td>Matendechere</td>
+        <td>Pungoma</td>
+      </tr>
+      <tr>
+        <td>Facebook</td>
+        <td>Bright</td>
+        <td>Kenya</td>
+      </tr>
+      <tr>
+        <td>VRGC</td>
+        <td>Ejoi</td>
+        <td>Rwanda</td>
+      </tr>
+    </table>
+
+    <p>
+      Even for the tables, we need not to start with table head (th), instead
+      you can insert your row and proceed with table details (td). Check this
+      example:
+    </p>
+    <table style="width: 50%" border="">
+      <tr>
+        <td>Elvis</td>
+        <td>Okiru</td>
+        <td>Ejoi</td>
+      </tr>
+    </table>
+
+    <p>
+      Now we want to work on the rowspan and colspan and see how they are
+      curated using the attributes. First, let's generate the table with all
+      cells, both blank and filled:
+    </p>
+    <h3>Both blank and filled cells:</h3>
+    <table style="width: 50%" border="">
+      <tr>
+        <th></th>
+        <th>Average</th>
+        <th></th>
+        <th>Red Eyes</th>
+      </tr>
+      <tr>
+        <td></td>
+        <th>height</th>
+        <th>weight</th>
+        <td></td>
+      </tr>
+      <tr>
+        <td>males</td>
+        <td>1.9</td>
+        <td>0.003</td>
+        <td>40%</td>
+      </tr>
+      <tr>
+        <td>Females</td>
+        <td>1.7</td>
+        <td>0.002</td>
+        <td>43%</td>
+      </tr>
+    </table>
+
+    <h3>Now we generate a table with both colspan and rowspan, demo:</h3>
+    <table style="width: 50%" border="">
+      <caption>
+        A test table with merged cells
+      </caption>
+      <tr>
+        <th rowspan="2"></th>
+        <th colspan="2">Average</th>
+        <th rowspan="2">Red Eyes</th>
+      </tr>
+      <tr>
+        <th>height</th>
+        <th>weight</th>
+      </tr>
+      <tr>
+        <th style="text-align: center">Males</th>
+        <td style="text-align: center">1.9</td>
+        <td style="text-align: center">0.003</td>
+        <td style="text-align: center">40%</td>
+      </tr>
+      <tr>
+        <th style="text-align: center">Females</th>
+        <td style="text-align: center">1.7</td>
+        <td style="text-align: center">0.002</td>
+        <td style="text-align: center">43%</td>
+      </tr>
+    </table>
+    <br />
+    <table style="width: 50%" border="">
+      <caption>
+        New Employees Records
+      </caption>
+      <tr>
+        <th>Name</th>
+        <th colspan="2">Jobs</th>
+        <th>Working Experience</th>
+      </tr>
+      <tr>
+        <td style="text-align: center">John</td>
+        <td style="text-align: center">Software Engineer</td>
+        <td style="text-align: center">Data Analyst</td>
+        <td style="text-align: center" rowspan="2">5 Years</td>
+      </tr>
+      <tr>
+        <td style="text-align: center">Ale</td>
+        <td style="text-align: center" colspan="2">Senior Web Developer</td>
+      </tr>
+      <tr>
+        <td style="text-align: center">Jack</td>
+        <td style="text-align: center">Junior Tech Writer</td>
+        <td style="text-align: center">Blogger</td>
+        <td style="text-align: center">6 Months</td>
+      </tr>
+    </table>
+    <br />
+    <h3>Provide Registration Details</h3>
+    <form action="">
+      <fieldset style="width: 10%">
+        <legend><b>Registration Details</b></legend>
+        <label for="">Username</label><br />
+        <input type="text" name="username" id="username" required /><br />
+        <label for="">Pin</label><br />
+        <input
+          type="text"
+          name="pin"
+          id=""
+          inputmode="numeric"
+          maxlength="4"
+          placeholder="****"
+          required
+        /><br />
+        <input type="checkbox" name="" id="" required />
+        <label for="">Remember me required</label><br />
+        <input type="submit" value="Login" />
+      </fieldset>
+    </form>
+    <br />
+    <a href="" target="_blank">Register |</a>
+    <a href="" target="_blank">Forgot Password</a>
+    <br />
+    <br />
+    <div style="margin: auto; width: 600px; background-color: lightgreen;">
+          <p>Use the form below for account, billing, or job posting support. Tou can also reach us at <br> <a style="color: maroon;" href="info@okirugroup.com">info@okirugroup.com</a> or <a style="color: maroon;" href="okirugroupltd@gmail.com">okirugroupltd@gmail.com.</a></p>
+          <form action="">
+            <fieldset style="width: 5%;">
+                <legend>Contact Us:</legend>
+            <div>
+                <label for="fname"><b>Full name</b></label>
+                <input type="text" name="fname" id="fname" placeholder="John Doe">
+                <label for="email"><b>Email address</b></label>
+                <input type="text" name="email" id="email" placeholder="example@gmail.com"><br>
+                <label for="subject"><b>Subject</b></label><br>
+                <input style="width: 98%;" type="text" name="subject" id="subject"><br>
+                <label for="message"><b>Message</b></label><br>
+                <textarea name="message" id="message" placeholder="Tell us how we can help..." cols="70%" rows="5%"></textarea><br>
+                <input style="background-color: maroon; color: white;" type="submit" value="Send message">
+            </div>
+            </fieldset>
+          </form>
+    </div>
+       
+
+
+    <h4>Follow me on my socials:</h4>
+    <a href="https://www.linkedin.com/" target="_blank"
+      ><i
+        class="fa-brands fa-linkedin-in fa-lg"
+        style="color: rgb(15, 221, 65)"
+      ></i
+    ></a>
+    <a href="https://github.com/" target="_blank"
+      ><i class="fa-brands fa-github fa-lg" style="color: rgb(15, 221, 65)"></i
+    ></a>
+    <a href="https://www.instagram.com/" target="_blank"
+      ><i
+        class="fa-brands fa-instagram fa-lg"
+        style="color: rgb(15, 221, 65)"
+      ></i
+    ></a>
+    <a href="https://www.facebook.com/" target="_blank"
+      ><i
+        class="fa-brands fa-square-facebook fa-lg"
+        style="color: rgb(15, 221, 65)"
+      ></i
+    ></a>
+  </body>
+</html>
+
+

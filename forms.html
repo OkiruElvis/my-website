@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms Test Run :</title><br>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body style="background-color: coral">
+    <h2>My Registration Form</h2>
+    <form action="">
+      <fieldset style="width: 10%">
+        <legend><b>Test Run on Forms</b></legend>
+        <label for="">First Name</label><br />
+        <input type="text" name="" id="" placeholder="Kasongoo" required/><br />
+        <label for="">Last Name</label><br />
+        <input type="text" name="" id="" placeholder="Yeyeee" required/><br />
+        <label for="phone">Contact Details:</label><br>
+        <select name="country-code" id="country-code">
+          <option value="">Select...</option>
+          <option value="Kenya">+254</option>
+          <option value="UK">+44</option>
+          <option value="USA">+1</option>
+          <option value="India">+91</option>
+        </select>
+        <input type="tel" name="phone" id="phone" placeholder="123-456-7890"><br>
+        <label for="">Age</label><br />
+        <input type="number" name="" id="" required/><br />
+        <label for="">Password</label><br />
+        <input type="password" name="password" id="password" inputmode="numeric" maxlength="4" placeholder="****" required/><br />
+        <label for="">Email</label><br />
+        <input type="email" name="" id="" placeholder="example@yahoo.com" required/><br />
+        <label for="">Submit Resume :</label>
+        <input type="file" name="" id="" /><br />
+        <label for="">Start Time</label>
+        <input type="time" name="" id="" /><br />
+        <label for="">DOB</label>
+        <input type="date" name="" id="" /><br />
+        <label for="">Gender :</label><br />
+        <input type="radio" name="gender" id="" />
+        <label for="">Male</label>
+        <input type="radio" name="gender" id="" />
+        <label for="">Female</label><br />
+        <label for="">Skills :</label><br />
+        <input type="checkbox" name="skills" id="" />
+        <label for="">Web Dev</label><br />
+        <input type="checkbox" name="skills" id="" />
+        <label for="">Software Dev</label><br />
+        <input type="checkbox" name="skills" id="" />
+        <label for="">Graphic Design</label><br />
+        <input type="submit" name="" id="" value="Register" />
+      </fieldset>
+    </form>
+    <br />
+    <br />
+    <br />
+    <h2>My Feedback Form</h2>
+    <form action="">
+        <fieldset style="width: 30%;">
+            <legend><b>Feedback Form Test run</b></legend>
+      <ul>
+        <li>
+          <label for="name">Name</label>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Enter Full Name"
+            required
+          />
+        </li>
+        <li>
+          <label for="email">Email</label>
+          <input
+            type="text"
+            name="email"
+            id="email"
+            placeholder="example@gmail.com"
+            required
+          />
+        </li>
+        <li>
+          <label for="password">Password</label>
+          <input type="password" name="password" id="password" required />
+        </li>
+        <li>
+          <label>Please check all the emotions that apply to you:</label>
+          <ul>
+            <li>
+              <label for="angry">Angry</label>
+              <input type="checkbox" name="emotions" id="angry" checked/>
+            </li>
+            <li>
+              <label for="sad">Sad</label>
+              <input type="checkbox" name="emotions" id="sad" />
+            </li>
+            <li>
+              <label for="happy">Happy</label>
+              <input type="checkbox" name="emotions" id="happy" />
+            </li>
+            <li>
+              <label for="ambivalent">Ambivalent</label>
+              <input type="checkbox" name="emotions" id="ambivalent" />
+            </li>
+          </ul>
+        </li>
+        <li>
+          <label>How satisfied were you with our service?</label>
+          <ul>
+            <li>
+              <label for="verysatisfied">Very Satisfied</label>
+              <input type="radio" name="satisfaction" id="verysatisfied" checked/>
+            </li>
+            <li>
+              <label for="satisfied">Satisfied</label>
+              <input type="radio" name="satisfaction" id="satisfied" />
+            </li>
+            <li>
+              <label for="didn'tcare">Didn't care</label>
+              <input type="radio" name="satisfaction" id="didn'tcare" />
+            </li>
+            <li>
+              <label for="dissatisfied">Dissatisfied</label>
+              <input type="radio" name="satisfaction" id="dissatisfied" />
+            </li>
+            <li>
+              <label for="verydissatisfied">Very Dissatisfied</label>
+              <input type="radio" name="satisfaction" id="verydissatisfied" />
+            </li>
+          </ul>
+        </li>
+        <li>
+          <label for="comments">Further comments:</label>
+          <textarea
+            name="comments"
+            id="comments"
+            placeholder="Write your comments here..."
+            cols="30"
+            rows="5"
+          ></textarea>
+        </li>
+        <li>
+          <label for="photo">Bio photo:</label>
+          <input type="file" name="photo" id="photo" accept="image" />
+        </li>
+        <li>
+            <label for="">Location visited:</label>
+            <select name="" id="">
+                <option value="">Select Location</option>
+                <option value="nrb">Nairobi</option>
+                <option value="ktl">Kitale</option>
+                <option value="bg">Bungoma</option>
+                <option value="msa">Mombasa</option>
+                <option value="eld">Eldoret</option>
+            </select>
+        </li><br>
+        <li>
+            <input type="submit" name="" id="">
+        </li>
+      </ul>
+      </fieldset>
+    </form>
+    <br>
+    <h4>Follow me on my socials:</h4><br>
+    <a href="https://www.youtube.com/" target="_blank"><i class="fa-brands fa-youtube fa-lg" style="color: rgb(108, 221, 15);"></i></a>
+    <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram fa-lg" style="color: rgb(108, 221, 15);"></i></a>
+    <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin-in fa-lg" style="color: rgb(108, 221, 15);"></i></a>
+    <a href="https://github.com/" target="_blank"><i class="fa-brands fa-github-alt fa-lg" style="color: rgb(108, 221, 15);"></i></a>
+    <a href="https://x.com/" target="_blank"><i class="fa-brands fa-x-twitter fa-lg" style="color: rgb(108, 221, 15);"></i></a>
+  </body>
+</html>
